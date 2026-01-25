@@ -1,0 +1,83 @@
+{
+  "Tarifeler": [
+    {
+      "MinKm": 0,
+      "MaxKm": 1,
+      "AylikUcret": 3376.00,
+      "YillikUcret": 31067.00
+    },
+    {
+      "MinKm": 1,
+      "MaxKm": 3,
+      "AylikUcret": 3616.00,
+      "YillikUcret": 33273.00
+    },
+    {
+      "MinKm": 3,
+      "MaxKm": 5,
+      "AylikUcret": 3908.00,
+      "YillikUcret": 35956.00
+    },
+    {
+      "MinKm": 5,
+      "MaxKm": 7,
+      "AylikUcret": 4075.00,
+      "YillikUcret": 37495.00
+    },
+    {
+      "MinKm": 7,
+      "MaxKm": 9,
+      "AylikUcret": 4297.00,
+      "YillikUcret": 39534.00
+    },
+    {
+      "MinKm": 9,
+      "MaxKm": 11,
+      "AylikUcret": 4977.00,
+      "YillikUcret": 45795.00
+    },
+    {
+      "MinKm": 11,
+      "MaxKm": 13,
+      "AylikUcret": 5729.00,
+      "YillikUcret": 52712.00
+    },
+    {
+      "MinKm": 13,
+      "MaxKm": 15,
+      "AylikUcret": 6017.00,
+      "YillikUcret": 55360.00
+    },
+    {
+      "MinKm": 15,
+      "MaxKm": 17,
+      "AylikUcret": 6495.00,
+      "YillikUcret": 59760.00
+    },
+    {
+      "MinKm": 17,
+      "MaxKm": 19,
+      "AylikUcret": 6867.00,
+      "YillikUcret": 63183.00
+    },
+    {
+      "MinKm": 19,
+      "MaxKm": 21,
+      "AylikUcret": 7308.00,
+      "YillikUcret": 67238.00
+    },
+    {
+      "MinKm": 21,
+      "MaxKm": 23,
+      "AylikUcret": 7611.00,
+      "YillikUcret": 70029.00
+    },
+    {
+      "MinKm": 23,
+      "MaxKm": 25,
+      "AylikUcret": 7907.00,
+      "YillikUcret": 72748.00
+    }
+  ],
+  "25KmUzeriKmBasi": 66.66
+}
